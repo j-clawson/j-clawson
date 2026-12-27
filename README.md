@@ -20,7 +20,7 @@ ___
 ___
 
 ## 🔭 Relevant Experience
-#### **Data Science Engineer Intern at AT&T** (Jun 2026 – Aug 2026)
+#### **Data Science/Software Engineer Intern at AT&T** (Jun 2026 – Aug 2026)
 - Built a recommendation model and data pipelines in Databricks
 - National finalist (top 4 of 20 teams) at the AT&T Intern Innovation Hackathon
 
