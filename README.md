@@ -1,5 +1,5 @@
 ## Hello! I'm James Clawson, a fourth-year UCLA student from rural New Jersey
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/james-clawson-a24292291/) [![Email me!](https://img.shields.io/badge/Email-Contact%20Me-red)](mailto::theclaw2023@g.ucla.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/james-clawson-a24292291/) [![Email me!](https://img.shields.io/badge/Email-Contact%20Me-red)](mailto:theclaw2023@g.ucla.edu)
 ---
 
 ## ❓ About Me
@@ -20,21 +20,25 @@ ___
 ___
 
 ## 🔭 Relevant Experience
-#### **[Data Science Intern](https://www.bdsy.org) at Yale University**
-- Selected as one of 25 undergraduates from a global pool of over 850 applicants for Yale's inaugural Big Data Summer Immersion (BDSY), engaging with Yale faculty over logistic regression, neural networks, advanced SQL querying, and the applications of generative AI models
-- Designed and led the presentation of an original research poster to an audience of ~100 Yale faculty and researchers at the Symposium on Big Data, Human Health, and Statistics (more details on this in the Projects section below!)  
+#### **Data Science Engineer Intern at AT&T** (Jun 2026 – Aug 2026)
+- Built a recommendation model and data pipelines in Databricks
+- National finalist (top 4 of 20 teams) at the AT&T Intern Innovation Hackathon
 
-#### **[Machine Learning Researcher](https://ucladatares.com/teams/research/) at DataRes**
-- Selected from a competitive university-wide applicant pool to collaborate with peers on deep learning and natural language processing projects
-- Most recent project, a Car Manual LLM, makes use of sentence-transformers, the Chroma vector database, and a retrieval-augmented generation (RAG) pipeline --> more information in the Projects section below!
-  
-#### **[Statistical Researcher](https://lohmueller.eeb.ucla.edu/) at the Lohmueller Lab**
-- Implementing statistical modeling techniques via Python and Bash scripts to visualize genetic variation across the Channel Island and Gray Fox populations
-- Utilizing Hoffman2, UCLA's high-powered computing (HPC) cluster  
+#### **Undergraduate Researcher at the UCLA Trustworthy AI Lab** (May 2026 – present)
+- Advised by Prof. Guang Cheng, I study whether data from AI agent gameplay can improve language models' reasoning through post-training
+- Co-organized a UCLA-wide AI agent tournament at the SAIR Science x AI Summit, where 200 agents competed in games like Pokémon and Werewolf, and fine-tuned Qwen3-0.6B with reinforcement learning from verifiable rewards (GRPO)
 
-#### **[Peer Learning Facilitator](https://www.aap.ucla.edu/units/peer-learning/) at UCLA AAP**
-- Serving as a peer mentor for low-income, underrepresented undergraduates in the AAP community
-- Started as the sole Math 115A (Linear Algebra) peer tutor during the Spring 2025 quarter, now teaching Statistics 100A (Introduction to Probability)
+#### **Undergraduate Researcher at the UCLA Robot Intelligence Lab (URIL)** (Mar 2026 – present)
+- Advised by Prof. Yuchen Cui, I study how compressing vision-language-action models with quantization and pruning affects their performance
+- Fine-tuned a model to 98% success on a pick-and-place task, then compressed it to run on an iPhone 15
+
+#### **[Peer Learning Facilitator](https://www.aap.ucla.edu/units/peer-learning/) at UCLA AAP** (Mar 2025 – Apr 2026)
+- Served as a peer mentor for low-income, underrepresented undergraduates in the AAP community
+- Started as the sole Math 115A (Linear Algebra) peer tutor during the Spring 2025 quarter, then taught Statistics 100A (Introduction to Probability)
+
+#### **[Research Fellow](https://www.bdsy.org) at Yale University** (Jun 2025 – Aug 2025)
+- Selected as one of 25 undergraduates from a global pool of over 800 applicants for Yale's inaugural Big Data Summer Immersion (BDSY), engaging with Yale faculty over logistic regression, neural networks, advanced SQL querying, and the applications of generative AI models
+- Designed and led the presentation of an original research poster to an audience of ~100 Yale faculty and researchers at the Symposium on Big Data, Human Health, and Statistics (more details on this in the Projects section below!)
 ___
 
 ## ⚡ Projects
