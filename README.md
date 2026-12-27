@@ -24,11 +24,11 @@ ___
 - Built a recommendation model and data pipelines in Databricks
 - National finalist (top 4 of 20 teams) at the AT&T Intern Innovation Hackathon
 
-#### **[Undergraduate Researcher at the UCLA Trustworthy AI Lab](https://people.stat.ucla.edu/guangcheng/)** (May 2026 – present)
+#### **Undergraduate Researcher at the [UCLA Trustworthy AI Lab](https://people.stat.ucla.edu/guangcheng/)** (May 2026 – present)
 - Advised by Prof. Guang Cheng, I study whether data from AI agent gameplay can improve language models' reasoning through post-training
 - Co-organized a UCLA-wide AI agent tournament at the SAIR Science x AI Summit, where 200 agents competed in games like Pokémon and Werewolf, and fine-tuned Qwen3-0.6B with reinforcement learning from verifiable rewards (GRPO)
 
-#### **[Undergraduate Researcher at the UCLA Robot Intelligence Lab](https://uril.cs.ucla.edu/)** (Mar 2026 – present)
+#### **Undergraduate Researcher at the [UCLA Robot Intelligence Lab](https://uril.cs.ucla.edu/)** (Mar 2026 – present)
 - Advised by Prof. Yuchen Cui, I study how compressing vision-language-action models with quantization and pruning affects their performance
 - Fine-tuned a model to 98% success on a pick-and-place task, then compressed it to run on an iPhone 15
 
